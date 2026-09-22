@@ -243,5 +243,4 @@ VA populations.
 
 # Week 5: Reading Paper on Phylogenomic Methods 
 ## Barrett et al. (2016). An introduction to plant phylogenomics with a focus on palms
-- **Date:** 9/22/26
-- **OS Environment:** R and Rstudio
+- **Date:** 9/22/2026

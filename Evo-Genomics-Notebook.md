@@ -236,3 +236,12 @@ One OH subpopulation, OH-LV, appears distinct from most other OH subpopulations,
 that are heavily clustered with the WV cluster. The VA subpopulations have the most varation across both principal components, with multiple subpopulations
 scattered widely compared to the clustering of WV and most OH subpopulations. This points to more genetic separation/isolation and distinct populations between 
 VA populations. 
+
+
+
+
+
+## Week 5: Reading Paper on Phylogenomic Methods 
+# Barrett et al. (2016). An introduction to plant phylogenomics with a focus on palms
+- **Date:** 9/22/26
+- **OS Environment:** R and Rstudio
